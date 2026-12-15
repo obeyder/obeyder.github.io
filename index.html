@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bizi Instagram'da takip edin</title>
+<meta name="description" content="Bartın'daki üç Instagram sayfamıza buradan ulaşabilirsiniz.">
+<meta name="theme-color" content="#1f3a5f">
+<style>
+  :root {
+    --bg: #f4f1ec;
+    --ink: #1c2430;
+    --muted: #5b6573;
+    --card: #ffffff;
+    --navy: #1f3a5f;
+    --ring: #e0a43a;
+    --ig: linear-gradient(45deg, #f9b233 0%, #ee4c54 45%, #c13584 75%, #833ab4 100%);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    display: flex;
+    justify-content: center;
+    padding: 48px 20px 32px;
+    line-height: 1.45;
+  }
+  main { width: 100%; max-width: 440px; }
+  header { text-align: center; margin-bottom: 32px; }
+  .badge {
+    width: 72px; height: 72px; margin: 0 auto 18px;
+    border-radius: 22px;
+    background: var(--ig);
+    display: grid; place-items: center;
+    box-shadow: 0 8px 24px rgba(193, 53, 132, .25);
+  }
+  .badge svg { width: 40px; height: 40px; }
+  h1 {
+    font-size: 1.6rem; line-height: 1.2; margin: 0 0 8px;
+    letter-spacing: -0.01em;
+  }
+  header p { margin: 0; color: var(--muted); font-size: 1.05rem; }
+
+  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+  a.link {
+    display: flex; align-items: center; gap: 16px;
+    min-height: 76px;
+    padding: 14px 18px;
+    background: var(--card);
+    color: var(--ink);
+    text-decoration: none;
+    border-radius: 18px;
+    border: 2px solid transparent;
+    box-shadow: 0 1px 2px rgba(28, 36, 48, .06), 0 4px 14px rgba(28, 36, 48, .06);
+    transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+  }
+  a.link:hover { transform: translateY(-2px); box-shadow: 0 2px 4px rgba(28,36,48,.08), 0 10px 24px rgba(28,36,48,.10); }
+  a.link:active { transform: translateY(0); }
+  a.link:focus-visible { outline: none; border-color: var(--ring); }
+  .icon {
+    flex: none; width: 48px; height: 48px; border-radius: 14px;
+    background: var(--ig); display: grid; place-items: center;
+  }
+  .icon svg { width: 26px; height: 26px; }
+  .text { flex: 1; min-width: 0; }
+  .name { display: block; font-weight: 700; font-size: 1.08rem; }
+  .handle { display: block; color: var(--muted); font-size: .95rem; overflow-wrap: anywhere; }
+  .arrow { flex: none; color: var(--navy); opacity: .55; }
+  .arrow svg { width: 22px; height: 22px; display: block; }
+
+  footer { text-align: center; margin-top: 36px; color: var(--muted); font-size: .85rem; }
+
+  @media (prefers-reduced-motion: reduce) { a.link { transition: none; } a.link:hover { transform: none; } }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #12171f; --ink: #eef1f5; --muted: #a3adbb; --card: #1c2430; --navy: #c9d6ea; }
+    a.link { box-shadow: none; border-color: #2a3442; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="badge" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="#fff" stroke="none"/></svg>
+    </div>
+    <h1>Bizi Instagram'da takip edin</h1>
+    <p>Takip etmek istediğiniz sayfaya dokunun.</p>
+  </header>
+
+  <ul>
+    <li>
+      <a class="link" href="https://www.instagram.com/bartinotizmengelliler/">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="#fff" stroke="none"/></svg></span>
+        <span class="text"><span class="name">Bartın Otizm ve Engelliler</span><span class="handle">@bartinotizmengelliler</span></span>
+        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+      </a>
+    </li>
+    <li>
+      <a class="link" href="https://www.instagram.com/obey_der/">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="#fff" stroke="none"/></svg></span>
+        <span class="text"><span class="name">OBEY-DER</span><span class="handle">@obey_der</span></span>
+        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+      </a>
+    </li>
+    <li>
+      <a class="link" href="https://www.instagram.com/bartin_tossfed/">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="#fff" stroke="none"/></svg></span>
+        <span class="text"><span class="name">Bartın TÖSSFED</span><span class="handle">@bartin_tossfed</span></span>
+        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+      </a>
+    </li>
+  </ul>
+
+  <footer>Bartın</footer>
+</main>
+</body>
+</html>
