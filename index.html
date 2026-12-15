@@ -59,13 +59,15 @@
   h1 {
     font-family: var(--display); font-weight: 800;
     font-size: clamp(1.7rem, 7.4vw, 2.4rem); line-height: 1.05; letter-spacing: -0.01em;
-    margin: 0 0 4px;
+    margin: 0 0 4px; text-wrap: balance;
   }
   h1 .ig { background: var(--ig); -webkit-background-clip: text; background-clip: text; color: transparent; }
   .lead { margin: 0; color: var(--muted); font-size: .95rem; }
 
   /* Kartlar */
-  main { flex: 1; width: 100%; max-width: 480px; margin: 0 auto; padding: 0 14px 20px; }
+  main { flex: 1; width: 100%; max-width: 480px; margin: 0 auto; padding: 0 14px 20px; display: flex; flex-direction: column; }
+  main ol { margin-bottom: auto; }
+  @media (min-height: 760px) { .hero { padding-top: 6vh; padding-bottom: 3vh; } }
   ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
   .card {
     --c: var(--r5);
